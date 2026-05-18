@@ -1,8 +1,8 @@
 package com.cg;
 
 public class StaticDemo {
-	
-	static String name="rahul";
+
+	static String name = "rahul";
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
@@ -11,17 +11,17 @@ public class StaticDemo {
 		System.out.println(StaticDemo.name);
 		StaticDemo.demo();
 	}
-	
+
 	static {
 		System.out.println("Static block");
 	}
-	
+
 	static void myStaticMethod() {
 		System.out.println("Inside method-1");
 	}
-	
+
 	static void demo() {
-		int marks =99;
+		int marks = 99;
 		System.out.println(marks);
 	}
 
